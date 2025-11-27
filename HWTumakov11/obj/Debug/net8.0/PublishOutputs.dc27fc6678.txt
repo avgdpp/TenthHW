@@ -1,0 +1,10 @@
+C:\Users\kiril\source\repos\TenthHW\HWTumakov11\bin\Debug\net8.0\publish\OutOfHW.exe
+C:\Users\kiril\source\repos\TenthHW\HWTumakov11\bin\Debug\net8.0\publish\HWTumakov11.exe
+C:\Users\kiril\source\repos\TenthHW\HWTumakov11\bin\Debug\net8.0\publish\OutOfHW.deps.json
+C:\Users\kiril\source\repos\TenthHW\HWTumakov11\bin\Debug\net8.0\publish\OutOfHW.runtimeconfig.json
+C:\Users\kiril\source\repos\TenthHW\HWTumakov11\bin\Debug\net8.0\publish\HWTumakov11.dll
+C:\Users\kiril\source\repos\TenthHW\HWTumakov11\bin\Debug\net8.0\publish\HWTumakov11.deps.json
+C:\Users\kiril\source\repos\TenthHW\HWTumakov11\bin\Debug\net8.0\publish\HWTumakov11.runtimeconfig.json
+C:\Users\kiril\source\repos\TenthHW\HWTumakov11\bin\Debug\net8.0\publish\HWTumakov11.pdb
+C:\Users\kiril\source\repos\TenthHW\HWTumakov11\bin\Debug\net8.0\publish\OutOfHW.dll
+C:\Users\kiril\source\repos\TenthHW\HWTumakov11\bin\Debug\net8.0\publish\OutOfHW.pdb

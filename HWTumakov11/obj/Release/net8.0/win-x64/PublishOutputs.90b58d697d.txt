@@ -1,0 +1,3 @@
+C:\Users\kiril\source\repos\TenthHW\HWTumakov11.pdb
+C:\Users\kiril\source\repos\TenthHW\BankLib.pdb
+C:\Users\kiril\source\repos\TenthHW\HWTumakov11.exe

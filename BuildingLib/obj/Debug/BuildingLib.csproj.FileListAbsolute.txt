@@ -1,0 +1,6 @@
+C:\Users\kiril\source\repos\TenthHW\BuildingLib\bin\Debug\BuildingLib.dll
+C:\Users\kiril\source\repos\TenthHW\BuildingLib\bin\Debug\BuildingLib.pdb
+C:\Users\kiril\source\repos\TenthHW\BuildingLib\obj\Debug\BuildingLib.csproj.AssemblyReference.cache
+C:\Users\kiril\source\repos\TenthHW\BuildingLib\obj\Debug\BuildingLib.csproj.CoreCompileInputs.cache
+C:\Users\kiril\source\repos\TenthHW\BuildingLib\obj\Debug\BuildingLib.dll
+C:\Users\kiril\source\repos\TenthHW\BuildingLib\obj\Debug\BuildingLib.pdb

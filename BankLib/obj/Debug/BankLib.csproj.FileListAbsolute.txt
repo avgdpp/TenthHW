@@ -1,0 +1,6 @@
+C:\Users\kiril\source\repos\TenthHW\BankLib\bin\Debug\BankLib.dll
+C:\Users\kiril\source\repos\TenthHW\BankLib\bin\Debug\BankLib.pdb
+C:\Users\kiril\source\repos\TenthHW\BankLib\obj\Debug\BankLib.csproj.AssemblyReference.cache
+C:\Users\kiril\source\repos\TenthHW\BankLib\obj\Debug\BankLib.csproj.CoreCompileInputs.cache
+C:\Users\kiril\source\repos\TenthHW\BankLib\obj\Debug\BankLib.dll
+C:\Users\kiril\source\repos\TenthHW\BankLib\obj\Debug\BankLib.pdb
